@@ -1,0 +1,1 @@
+<h1> The video included how to create migration so uploaded a table also </h1>
